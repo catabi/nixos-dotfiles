@@ -1,8 +1,9 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
     "logo": {       
-        "source": "~/dots/config/fastfetch/nixos.txt",
-        "type": "file",
+        "source": "~/dots/config/fastfetch/nixos-trans.png",
+        "type": "kitty-direct",
+        "width": 40,
         "color": {
         "1": "38;2;178;38;112",
         "2": "38;2;216;119;177",
@@ -11,17 +12,18 @@
         "5": "38;2;214;62;0"
         },
         "padding": {
-            "top": 1,
+            "top": 3,
             "left": 2,
             "right": 3,
             "bottom": 0
-        } 
+        }
+        
     }, 
     "modules": [
         "break",
         {
             "type": "custom",
-            "format": "\u001b[90m┌─────────────────Hardware─────────────────┐"
+            "format": "\u001b[37m┌─────────────────Hardware─────────────────┐"
         },
         {
             "type": "host",
@@ -52,12 +54,12 @@
         },
         {
             "type": "custom",
-            "format": "\u001b[90m└──────────────────────────────────────────┘"
+            "format": "\u001b[37m└──────────────────────────────────────────┘"
         },
         "break",
         {
             "type": "custom",
-            "format": "\u001b[90m┌─────────────────Software─────────────────┐"
+            "format": "\u001b[37m┌─────────────────Software─────────────────┐"
         },
         {
             "type": "os",
@@ -112,12 +114,12 @@
         },
         {
             "type": "custom",
-            "format": "\u001b[90m└──────────────────────────────────────────┘"
+            "format": "\u001b[37m└──────────────────────────────────────────┘"
         },
         "break",
         {
             "type": "custom",
-            "format": "\u001b[90m┌─────────────Uptime / Age / DT────────────┐"
+            "format": "\u001b[37m┌─────────────Uptime / Age / DT────────────┐"
         },
         {
             "type": "command",
@@ -137,7 +139,7 @@
         },
         {
             "type": "custom",
-            "format": "\u001b[90m└──────────────────────────────────────────┘"
+            "format": "\u001b[37m└──────────────────────────────────────────┘"
         },
         {
             "type": "colors",

@@ -1,13 +1,11 @@
 {
   pkgs,
   inputs,
-  mcsr-nixos,
   ...
 }: {
   imports = [
     ./nvf-configuration.nix
     #./yazi/yazi.nix
-    #./mcsr-nixos.nix
   ];
 
   # List packages installed in system profile. To search, run:
