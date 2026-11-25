@@ -142,6 +142,7 @@
     #texlivePackages.lastpage
     #texlab
     ninjabrain-bot
+    bluej
   ];
   ## Obs with Nvidia and plugins
   programs.obs-studio = {
