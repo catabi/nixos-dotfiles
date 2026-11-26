@@ -36,6 +36,8 @@
 
   services.printing.enable = true;
 
+  services.gvfs.enable = true;
+
   # Bootloader.
   boot.loader.limine.enable = true;
   boot.loader.limine.maxGenerations = 2;

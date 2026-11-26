@@ -1,12 +1,14 @@
 {inputs, ...}: {
   imports = [
     inputs.noctalia.nixosModules.default
+    inputs.luciole.nixosModules.default
   ];
 
   programs.noctalia = {
     enable = true;
     recommendedServices.enable = true;
   };
+  programs.luciole.enable = true;
 
   nix.settings = {
     extra-substituters = ["https://noctalia.cachix.org"];
