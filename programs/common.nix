@@ -143,6 +143,7 @@
     #texlab
     ninjabrain-bot
     bluej
+    lsd
   ];
   ## Obs with Nvidia and plugins
   programs.obs-studio = {
