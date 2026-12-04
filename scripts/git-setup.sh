@@ -20,6 +20,6 @@ if [ "$initrepo" = true ]; then
 fi
 read -p "repo name (User/Repo): " repo
 gh auth login
-git remote set-url origin git@github.com:"$repo"
+git remote add origin git@github.com:"$repo"
 sudo git config --global --add safe.directory "$dir"
 #git push -u origin main

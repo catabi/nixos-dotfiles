@@ -64,6 +64,14 @@
     aseprite
     eloquent
 
+    vimPlugins.vimtex
+    texlivePackages.latexmk
+    texliveFull
+    #miktex
+    #texlivePackages.pdftex
+    #texlivePackages.lastpage
+    #texlab
+
     ## Screenshots and recording
 
     ## File Stuff
@@ -113,6 +121,8 @@
     openjdk
     python3
     jq
+    jupyter
+    bluej
 
     ## Misc
     kdePackages.qtsvg
@@ -134,15 +144,7 @@
     melonloader-installer
     #dijo #todo list tui
 
-    vimPlugins.vimtex
-    texlivePackages.latexmk
-    texliveFull
-    #miktex
-    #texlivePackages.pdftex
-    #texlivePackages.lastpage
-    #texlab
     ninjabrain-bot
-    bluej
     lsd
   ];
   ## Obs with Nvidia and plugins
