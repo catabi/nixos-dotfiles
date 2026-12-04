@@ -81,7 +81,7 @@
           {
             key = "F";
             mode = "n";
-            action = "Telescope find_files";
+            action = "<cmd>Telescope find_files<cr>";
             desc = "Telescope file search";
           }
         ];
