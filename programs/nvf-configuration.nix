@@ -77,6 +77,14 @@
             '';
           };
         };
+        keymaps = [
+          {
+            key = "F";
+            mode = "n";
+            action = "Telescope find_files";
+            desc = "Telescope file search";
+          }
+        ];
       };
     };
   };
